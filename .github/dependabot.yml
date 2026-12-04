@@ -15,3 +15,15 @@ updates:
     ignore:
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+      exclude:
+        - "project-ncl/shared-github-actions/*"
+    groups:
+      shared-github-actions:
+        patterns:
+          - "project-ncl/shared-github-actions/*"
