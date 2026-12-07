@@ -11,7 +11,7 @@ updates:
       interval: 'daily'
     open-pull-requests-limit: 7
     cooldown:
-      default-days: 7
+      default-days: 5
     ignore:
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
